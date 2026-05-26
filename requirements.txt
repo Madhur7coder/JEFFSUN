@@ -1,2 +1,6 @@
 yfinance>=0.2.40
 pandas>=2.0
+mcp>=1.0
+httpx>=0.27
+# Optional — only needed for tv_get_ohlcv. Install from git:
+# pip install --upgrade git+https://github.com/rongardF/tvdatafeed.git

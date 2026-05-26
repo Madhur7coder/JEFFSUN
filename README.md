@@ -81,6 +81,12 @@ RVOL, with the key metrics inline:
 - Position-management rule #12 isn't a scan filter — applies only to existing
   holdings, not new entries.
 
+## MCP server
+
+This repo also ships a **TradingView MCP server** (`jeffsun_mcp/`) that exposes
+the rule engine + TradingView scanner/watchlist/OHLCV access to any MCP client
+(Claude Desktop, Claude Code, Cursor). See [`MCP_SETUP.md`](./MCP_SETUP.md).
+
 ## Disclaimer
 
 This is a personal study tool, not investment advice. Do your own work.
